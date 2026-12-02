@@ -1,5 +1,5 @@
-# Writes the entry text for its make.fun bounty to
-# /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
+# Entry program for the Name the Final Boss bounty: writes the name
+# to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
 import os
 
 TEXT = 'MALACHAR, THE UNWRITTEN ENDING'
